@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Georgia, sans-serif;
+}
+
+/* Container principal com imagem de fundo */
+.container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: url('https://downloadwap.com/thumbs2/wallpapers/p2ls/new/37/KnSDB1Ig.jpg') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+}
+
+/* Caixa de texto do lado esquerdo */
+.text-box {
+  max-width: 400px;
+  color: White;
+}
+
+.text-box h1 {
+  font-size: 2.5em;
+  line-height: 1.2;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Botão de ação */
+.btn {
+  background-color: #b30000;
+  color: rgb(244, 244, 244);
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #900000;
+}
